@@ -15,14 +15,14 @@
      greys — that was the original bug) but different *enough* that the
      gradients already written into the tiles, panels and header overlay
      actually render as gradients instead of flat rectangles. */
-  --grey:       #4A473F;
+  --grey:       #57534C;
   --ink:        #FFFFFF;
-  --charcoal:   #221F1A;
-  --charcoal-2: #2C2822;
-  --charcoal-3: #17150F;
-  --paper:      #47443C;
-  --paper-2:    #524E44;
-  --paper-3:    #3B3830;
+  --charcoal:   #3F3B37;
+  --charcoal-2: #47433E;
+  --charcoal-3: #312F2B;
+  --paper:      #57534C;
+  --paper-2:    #625D55;
+  --paper-3:    #4C4842;
   /* secondary/body copy — white at reduced opacity, so every text colour
      on the site is still either "white" or "gold" as requested */
   --grey-text:  rgba(255,255,255,0.82);
@@ -33,10 +33,10 @@
   --dark:       #17140F;
 
   /* gold foil — the site's accent colour */
-  --gold:       #D4AF37;
-  --gold-2:     #E8C766;
-  --gold-soft:  rgba(212,175,55,0.16);
-  --gold-line:  rgba(212,175,55,0.5);
+  --gold:       #DEC163;
+  --gold-2:     #E2CF92;
+  --gold-soft:  rgba(222,193,99,0.16);
+  --gold-line:  rgba(222,193,99,0.5);
   --gold-deep:  #B8942E;
 
   /* cream — a warm off-white (not pure #FFF) for the biggest headlines and
@@ -188,12 +188,12 @@ button{ font-family:inherit; }
 .site-header{
   position:fixed; top:0; left:0; right:0; z-index:100;
   padding:22px 0;
-  background:linear-gradient(to bottom, rgba(23,21,15,.7), rgba(23,21,15,0));
+  background:linear-gradient(to bottom, rgba(49,47,43,.7), rgba(49,47,43,0));
   transition:background .4s var(--ease), padding .4s var(--ease), border-color .4s var(--ease);
   border-bottom:1px solid transparent;
 }
 .site-header.is-scrolled{
-  background:rgba(23,21,15,0.92);
+  background:rgba(49,47,43,0.92);
   backdrop-filter:blur(18px) saturate(1.1);
   -webkit-backdrop-filter:blur(18px) saturate(1.1);
   padding:14px 0;
@@ -206,7 +206,7 @@ button{ font-family:inherit; }
   display:flex; align-items:center; justify-content:center;
   width:46px; height:46px; flex:none; border-radius:50%;
   border:1px solid var(--gold-line);
-  background:rgba(212,175,55,0.08);
+  background:rgba(222,193,99,0.08);
   transition:border-color .4s var(--ease), background .4s var(--ease);
 }
 .site-header.is-scrolled .logo-badge{ border-color:var(--gold); background:var(--gold-soft); }
@@ -356,14 +356,14 @@ button{ font-family:inherit; }
 .hero-grid{
   position:absolute; inset:0;
   background-image:
-    linear-gradient(rgba(188,154,76,0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(188,154,76,0.07) 1px, transparent 1px);
+    linear-gradient(rgba(226,207,146,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(226,207,146,0.07) 1px, transparent 1px);
   background-size:48px 48px;
   mask-image:linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,.15));
 }
 .hero-glow{
   position:absolute; inset:-20% -10% auto -10%; height:70%;
-  background:radial-gradient(60% 60% at 70% 20%, rgba(212,175,55,0.13), transparent 70%);
+  background:radial-gradient(60% 60% at 70% 20%, rgba(222,193,99,0.13), transparent 70%);
   pointer-events:none;
 }
 .hero-art{
@@ -416,7 +416,7 @@ button{ font-family:inherit; }
 }
 .page-hero::before{
   content:""; position:absolute; inset:-20% -10% auto -10%; height:80%;
-  background:radial-gradient(55% 60% at 78% 15%, rgba(212,175,55,0.16), transparent 70%);
+  background:radial-gradient(55% 60% at 78% 15%, rgba(222,193,99,0.16), transparent 70%);
   pointer-events:none;
 }
 .page-hero .hero-grid{ mask-image:linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,.35)); }
@@ -642,7 +642,7 @@ button{ font-family:inherit; }
 .testimonial::after{
   content:"\201C"; position:absolute; top:-28px; right:4px;
   font-family:var(--font-display); font-size:160px; line-height:1;
-  color:rgba(212,175,55,0.08); pointer-events:none;
+  color:rgba(222,193,99,0.08); pointer-events:none;
 }
 .testimonial p{ font-family:var(--font-display); font-style:italic; font-size:clamp(18px,2vw,23px); margin:0 0 14px; color:var(--cream); line-height:1.45; }
 .testimonial p::before{ content:"\201C"; color:var(--gold-2); font-style:normal; margin-right:4px; }
@@ -657,14 +657,14 @@ button{ font-family:inherit; }
 }
 .cta-band::before{
   content:""; position:absolute; inset:-40% -10% auto -10%; height:180%;
-  background:radial-gradient(50% 55% at 50% 0%, rgba(212,175,55,.14), transparent 70%);
+  background:radial-gradient(50% 55% at 50% 0%, rgba(222,193,99,.14), transparent 70%);
   pointer-events:none;
 }
 .cta-band::after{
   content:""; position:absolute; inset:0;
   background-image:
-    linear-gradient(rgba(212,175,55,0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(212,175,55,0.06) 1px, transparent 1px);
+    linear-gradient(rgba(222,193,99,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(222,193,99,0.06) 1px, transparent 1px);
   background-size:52px 52px;
   mask-image:radial-gradient(60% 90% at 50% 30%, black, transparent 80%);
   pointer-events:none;
